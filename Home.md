@@ -10,6 +10,24 @@ Returns information about surfing conditions at a specific beach ID, including t
 
 `surfreport/{beachId}`
 
+## H2 Heading
+
+1. One
+2. Two
+3. Three
+
+* Red
+* Green
+* Blue
+
+*bold*
+
+Use the `printf()` function.
+
+| First | Second | Third |
+|-----|-----|-----|
+|Sunday | Monday | Tuesday |
+
 ## HTTP method
 
 <span class="label label-primary">GET</span> 
@@ -69,7 +87,7 @@ The following table describes each item in the response.
 
 |Response item | Description |
 |----------|------------|
-| **beach** | The beach you selected based on the beach ID in the request. The beach name is the official name as described in the National Park Service Geodatabase. | 
+| **beach** | The beach you selected based on the beach ID in the request. The beach name is the official name as described in the National Park Service Geodatabase.123 | 
 | **{day}** | The day of the week selected. A maximum of 3 days get returned in the response. | 
 | **{time}** | The time for the conditions. This item is only included if you include a time parameter in the request. | 
 | **{day}/{time}/tide** | The level of tide at the beach for a specific day and time. Tide is the distance inland that the water rises to, and can be a positive or negative number. When the tide is out, the number is negative. When the tide is in, the number is positive. The 0 point reflects the line when the tide is neither going in nor out but is in transition between the two states. | 
